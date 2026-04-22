@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Simples</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator">
+        <form action="calculator2.php" method="post">
+            <div class="display">
+                <input type="text" name="expression" id="display" readonly>
+            </div>
+            <div class="buttons">
+                <button type="button" class="btn clear"><p class="sizetext" id="sizetext">C</p></button>
+                <button type="button" class="btn operation"><p class="sizetext" id="sizetext">/</p></button>
+                <button type="button" class="btn operation"><p class="sizetext" id="sizetext">*</p></button>
+                <button type="button" class="btn operation"><p class="sizetext" id="sizetext">-</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">7</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">8</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">9</p></button>
+                <button type="button" class="btn operation"><p class="sizetext" id="sizetext">+</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">4</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">5</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">6</p></button>
+                <button type="button" class="btn equals"><p class="sizetext" id="sizetext">=</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">1</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">2</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">3</p></button>
+                <button type="button" class="btn zero number"><p class="sizetext" id="sizetext">0</p></button>
+                <button type="button" class="btn number"><p class="sizetext" id="sizetext">.</p></button>
+            </div>
+            <input type="hidden" name="num1" id="num1">
+            <input type="hidden" name="operation" id="operation">
+            <input type="hidden" name="num2" id="num2">
+        </form>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
